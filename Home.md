@@ -1,0 +1,1 @@
+This is some quick and dirty documentation for the Ketchup2 app, to help during the presentation stage of the hackathon. Actual full scale documentation will be done "later".
